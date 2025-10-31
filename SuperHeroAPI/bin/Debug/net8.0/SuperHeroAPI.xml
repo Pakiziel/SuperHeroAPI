@@ -1,0 +1,73 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SuperHeroAPI</name>
+    </assembly>
+    <members>
+        <member name="T:SuperHeroAPI.Controllers.SuperHeroController">
+            <summary>
+            Ejemplo de documentacion
+            </summary>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.SuperHeroController.GetAllHeroes">
+            <summary>
+            Obtener Todos los Super Heroes
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.SuperHeroController.GetHero(System.Int32)">
+            <summary>
+            Obtener Heroe Por Indice
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.SuperHeroController.AddHero(SuperHeroAPI.Entities.SuperHero)">
+            <summary>
+            Agregar Heroe por Indice
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.SuperHeroController.UpdateHero(SuperHeroAPI.Entities.SuperHero)">
+            <summary>
+            Actualiza un Heroe por Indice
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.SuperHeroController.DeleteHero(System.Int32)">
+            <summary>
+            Elimina un Heroe por Indice
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:SuperHeroAPI.Controllers.WeatherForecastController">
+            <summary>
+            Controlador del clima
+            </summary>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.WeatherForecastController.#ctor(Microsoft.Extensions.Logging.ILogger{SuperHeroAPI.Controllers.WeatherForecastController})">
+            <summary>
+            Constructor de la clase
+            </summary>
+            <param name="logger">Para controlar los errores</param>
+        </member>
+        <member name="M:SuperHeroAPI.Controllers.WeatherForecastController.Get">
+            <summary>
+            Obtener todos los climas
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:SuperHeroAPI.Migrations.Initial">
+            <inheritdoc />
+        </member>
+        <member name="M:SuperHeroAPI.Migrations.Initial.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:SuperHeroAPI.Migrations.Initial.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:SuperHeroAPI.Migrations.Initial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>
